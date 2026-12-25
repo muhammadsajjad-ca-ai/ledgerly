@@ -1,14 +1,18 @@
 # Ledgerly
 
-Ledgerly is a responsive accounting dashboard built with React, TypeScript, and Vite.
+Ledgerly is a responsive accounting workspace built with React, TypeScript, and Vite.
 
 ## Features
 
-- Cash balance, income, expense, and profit overview
-- Searchable and filterable transaction ledger
-- Add transactions with browser-local persistence
-- Invoice status tracking
-- Financial report exports
+- Create and save a company account
+- Dashboard with receivables, payables, purchase commitments and net position
+- Purchase order creation and tracking
+- Customer invoices and vendor bills
+- Customer and vendor contacts
+- Products and services catalog
+- Accounting reports and CSV export
+- Company profile and workspace setup
+- Browser-local persistence
 - Responsive desktop and mobile navigation
 
 ## Run locally
